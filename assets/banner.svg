@@ -1,0 +1,259 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#03050D" />
+      <stop offset="50%" stop-color="#0A1026" />
+      <stop offset="100%" stop-color="#17113A" />
+    </linearGradient>
+
+    
+    <radialGradient id="nebula-left" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="nebula-galaxy" cx="78%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.42" />
+      <stop offset="45%" stop-color="#4F46E5" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0A1026" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="nebula-cyan" cx="68%" cy="35%" r="32%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="22%" stop-color="#E0F2FE" stop-opacity="0.95" />
+      <stop offset="48%" stop-color="#818CF8" stop-opacity="0.65" />
+      <stop offset="75%" stop-color="#7C3AED" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="arm-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="arm-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D0FE" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#A855F7" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <radialGradient id="text-scrim" cx="22%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#03050D" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#E879F9" />
+    </linearGradient>
+    <linearGradient id="meteor-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="70%" stop-color="#7DD3FC" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
+    </linearGradient>
+
+    
+    <filter id="blur-heavy" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+    <filter id="blur-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+    <filter id="star-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="1.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="clip">
+      <rect width="1200" height="280" rx="16" />
+    </clipPath>
+
+    
+    <g id="stars-far" fill="#CBD5E1">
+      <circle cx="45" cy="34" r="1.2" opacity="0.65" />
+      <circle cx="110" cy="198" r="1.1" opacity="0.55" />
+      <circle cx="190" cy="78" r="1.3" opacity="0.7" />
+      <circle cx="265" cy="242" r="1.2" opacity="0.6" />
+      <circle cx="330" cy="48" r="1.4" opacity="0.75" />
+      <circle cx="415" cy="145" r="1.1" opacity="0.55" />
+      <circle cx="490" cy="252" r="1.3" opacity="0.65" />
+      <circle cx="560" cy="38" r="1.2" opacity="0.7" />
+      <circle cx="635" cy="182" r="1.3" opacity="0.6" />
+      <circle cx="715" cy="64" r="1.1" opacity="0.55" />
+      <circle cx="790" cy="245" r="1.4" opacity="0.7" />
+      <circle cx="865" cy="32" r="1.2" opacity="0.6" />
+      <circle cx="940" cy="222" r="1.3" opacity="0.65" />
+      <circle cx="1025" cy="48" r="1.2" opacity="0.7" />
+      <circle cx="1110" cy="188" r="1.3" opacity="0.6" />
+      <circle cx="1170" cy="72" r="1.1" opacity="0.65" />
+    </g>
+
+    <g id="stars-mid" filter="url(#star-glow)">
+      <circle cx="85" cy="92" r="1.8" fill="#E0F2FE" />
+      <circle cx="220" cy="34" r="2.0" fill="#FFFFFF" />
+      <circle cx="375" cy="228" r="1.9" fill="#C4B5FD" />
+      <circle cx="515" cy="96" r="2.1" fill="#7DD3FC" />
+      <circle cx="670" cy="248" r="1.8" fill="#FFFFFF" />
+      <circle cx="760" cy="36" r="2.0" fill="#A5B4FC" />
+      <circle cx="895" cy="256" r="1.7" fill="#E0F2FE" />
+      <circle cx="1065" cy="94" r="2.1" fill="#FFFFFF" />
+      <circle cx="1145" cy="238" r="1.9" fill="#C084FC" />
+    </g>
+
+    <g id="stars-near" filter="url(#star-glow)">
+      
+      <path d="M160 226 L162 232 L168 234 L162 236 L160 242 L158 236 L152 234 L158 232 Z" fill="#FFFFFF" />
+      <path d="M460 40 L462 47 L469 49 L462 51 L460 58 L458 51 L451 49 L458 47 Z" fill="#7DD3FC" />
+      <path d="M620 120 L621.8 125.5 L627.5 127.3 L621.8 129.1 L620 134.6 L618.2 129.1 L612.5 127.3 L618.2 125.5 Z" fill="#E9D5FF" />
+      <path d="M830 74 L832 80 L838 82 L832 84 L830 90 L828 84 L822 82 L828 80 Z" fill="#FFFFFF" />
+      <path d="M1095 28 L1097 34 L1103 36 L1097 38 L1095 44 L1093 38 L1087 36 L1093 34 Z" fill="#BAE6FD" />
+      <circle cx="300" cy="145" r="2.3" fill="#FFFFFF" opacity="0.9" />
+      <circle cx="725" cy="168" r="2.2" fill="#38BDF8" opacity="0.9" />
+      <circle cx="1165" cy="140" r="2.4" fill="#FFFFFF" opacity="0.95" />
+    </g>
+
+    
+    <g id="spiral-arm-primary">
+      
+      <path d="M 0,0 C 38,-48 118,-74 188,-24 C 242,14 270,84 240,152" stroke="url(#arm-cyan)" stroke-width="24" stroke-linecap="round" opacity="0.45" filter="url(#blur-heavy)" />
+      
+      <path d="M 0,0 C 34,-42 110,-66 178,-18 C 228,18 252,82 224,142" stroke="url(#arm-cyan)" stroke-width="5" stroke-linecap="round" opacity="0.8" filter="url(#blur-soft)" />
+      
+      <circle cx="42" cy="-32" r="2.4" fill="#FFFFFF" />
+      <circle cx="68" cy="-42" r="1.8" fill="#BAE6FD" />
+      <circle cx="96" cy="-46" r="2.6" fill="#E0F2FE" />
+      <circle cx="122" cy="-40" r="1.7" fill="#FFFFFF" />
+      <circle cx="148" cy="-28" r="2.8" fill="#7DD3FC" />
+      <circle cx="174" cy="-10" r="2.0" fill="#FFFFFF" />
+      <circle cx="198" cy="12" r="2.5" fill="#C4B5FD" />
+      <circle cx="218" cy="40" r="1.8" fill="#E0F2FE" />
+      <circle cx="232" cy="72" r="2.3" fill="#FFFFFF" />
+      <circle cx="236" cy="106" r="1.6" fill="#A5B4FC" />
+      <circle cx="226" cy="136" r="1.9" fill="#7DD3FC" />
+      <circle cx="108" cy="-58" r="1.4" fill="#E879F9" />
+      <circle cx="164" cy="-26" r="1.5" fill="#C084FC" />
+      <circle cx="206" cy="30" r="1.5" fill="#38BDF8" />
+    </g>
+
+    <g id="spiral-arm-secondary">
+      <path d="M 0,0 C 28,-32 90,-48 144,-10 C 184,18 202,66 178,112" stroke="url(#arm-violet)" stroke-width="18" stroke-linecap="round" opacity="0.45" filter="url(#blur-heavy)" />
+      <path d="M 0,0 C 26,-28 84,-42 134,-6 C 172,20 186,62 165,104" stroke="url(#arm-violet)" stroke-width="3.5" stroke-linecap="round" opacity="0.7" filter="url(#blur-soft)" />
+      <circle cx="52" cy="-24" r="1.8" fill="#F5D0FE" />
+      <circle cx="90" cy="-28" r="2.2" fill="#FFFFFF" />
+      <circle cx="128" cy="-10" r="1.9" fill="#E879F9" />
+      <circle cx="158" cy="18" r="2.1" fill="#C4B5FD" />
+      <circle cx="176" cy="54" r="1.6" fill="#FFFFFF" />
+      <circle cx="172" cy="90" r="1.5" fill="#A855F7" />
+    </g>
+  </defs>
+
+  <style>
+    .title {
+      font: 800 50px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      fill: #F8FAFC;
+      letter-spacing: 7px;
+    }
+    .subtitle {
+      font: 500 20px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      fill: #BAE6FD;
+      letter-spacing: 1.5px;
+    }
+    .tags {
+      font: 600 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      fill: #94A3B8;
+      letter-spacing: 2.5px;
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    
+    <rect width="1200" height="280" fill="url(#bg)" />
+    <rect width="1200" height="280" fill="url(#nebula-left)" />
+    <rect width="1200" height="280" fill="url(#nebula-galaxy)" />
+    <rect width="1200" height="280" fill="url(#nebula-cyan)" />
+
+    
+    <g>
+      <use href="#stars-far" x="0" />
+      <use href="#stars-far" x="1200" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="38s" repeatCount="indefinite" />
+    </g>
+
+    
+    <g>
+      <use href="#stars-mid" x="0" />
+      <use href="#stars-mid" x="1200" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="22s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.75;1;0.65;1;0.75" dur="4s" repeatCount="indefinite" />
+    </g>
+
+    
+    <g>
+      <use href="#stars-near" x="0" />
+      <use href="#stars-near" x="1200" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="14s" repeatCount="indefinite" />
+    </g>
+
+    
+    <g opacity="0">
+      <line x1="0" y1="0" x2="110" y2="0" stroke="url(#meteor-grad)" stroke-width="2" stroke-linecap="round" />
+      <circle cx="110" cy="0" r="2.2" fill="#FFFFFF" filter="url(#star-glow)" />
+      <animateTransform attributeName="transform" type="translate" values="320 -20; 760 155" dur="1.4s" begin="0.8s;6.8s;12.8s;18.8s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="rotate" values="22" dur="1.4s" additive="sum" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0;0;0;0;0" keyTimes="0;0.05;0.16;0.22;0.4;0.6;0.8;1" dur="6s" repeatCount="indefinite" />
+    </g>
+    <g opacity="0">
+      <line x1="0" y1="0" x2="85" y2="0" stroke="url(#meteor-grad)" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="85" cy="0" r="1.8" fill="#BAE6FD" filter="url(#star-glow)" />
+      <animateTransform attributeName="transform" type="translate" values="720 -15; 1080 125" dur="1.2s" begin="3.5s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="rotate" values="21" dur="1.2s" additive="sum" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.35;0.45;0.5;0.62;0.68;0.85;1" dur="7.5s" repeatCount="indefinite" />
+    </g>
+
+    
+    <g transform="translate(940, 146) rotate(-17) scale(1, 0.44)">
+      
+      <circle cx="0" cy="0" r="250" fill="url(#core-glow)" opacity="0.32" filter="url(#blur-heavy)" />
+
+      
+      <g>
+        <use href="#spiral-arm-primary" />
+        <use href="#spiral-arm-primary" transform="rotate(180)" />
+        <use href="#spiral-arm-secondary" transform="rotate(88)" />
+        <use href="#spiral-arm-secondary" transform="rotate(268)" />
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite" />
+      </g>
+
+      
+      <circle cx="0" cy="0" r="68" fill="url(#core-glow)">
+        <animate attributeName="r" values="64;74;64" dur="5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="18" fill="#FFFFFF" opacity="0.92" filter="url(#blur-soft)" />
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" />
+    </g>
+
+    
+    <rect width="1200" height="280" fill="url(#text-scrim)" />
+
+    
+    <text x="64" y="116" class="title">OCEAN</text>
+    <text x="66" y="154" class="subtitle">Java Full-Stack Engineer</text>
+    <rect x="66" y="174" width="250" height="3" rx="1.5" fill="url(#accent)" />
+    <text x="66" y="210" class="tags">SPRING BOOT  •  ANGULAR  •  POSTGRESQL  •  DOCKER &amp; AWS</text>
+
+    
+    <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="15.5" stroke="#312E81" stroke-width="1.5" />
+  </g>
+</svg>
