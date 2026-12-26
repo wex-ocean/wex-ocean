@@ -1,37 +1,57 @@
-# 💫 About Me:
-Ocean | Full-Stack WordPress Specialist<br><br>Turning ideas into pixel-perfect, high-performance websites.<br>Expert in custom WordPress development, theme/plugin creation from scratch, complex API integrations, and WooCommerce solutions.<br><br>Tech stack:  <br>WordPress • PHP • JavaScript • jQuery • HTML • CSS • Tailwind CSS • SQL • Git • AI Agents (OpenAI + n8n automation)<br><br>Available for freelance & long-term projects.
+<p align="center">
+  <a href="https://devganesh.com">
+    <img src="./assets/banner.svg" alt="Ganesh Thapa — Java Full-Stack Engineer" width="100%" />
+  </a>
+</p>
 
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/#) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/cx-ocean-483b00397/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@#) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/#) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/#) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/#) 
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=wex-ocean&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=wex-ocean&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=wex-ocean&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=wex-ocean&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=wex-ocean&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://devganesh.com">
+    <img src="https://img.shields.io/badge/Portfolio-devganesh.com-111827?style=for-the-badge&logo=googlechrome&logoColor=818CF8" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="mailto:contact@devganesh.com">
+    <img src="https://img.shields.io/badge/Email-contact@devganesh.com-111827?style=for-the-badge&logo=gmail&logoColor=C084FC" alt="Email" />
+  </a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=wex-ocean&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/oceean) 
+### About
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Java Full-Stack Engineer based in **Lalitpur, Nepal**, focused on building resilient REST APIs, clean Angular frontends, and containerized cloud deployments.
+
+- **Core Focus:** Java 25, Spring Boot 4, Spring Security (JWT), Angular, PostgreSQL, Redis, Docker, and AWS.
+- **Commercial Background:** Delivered 15+ production web projects (90+ PageSpeed) and mentored 3 interns before pivoting full-time into Java backend & full-stack engineering.
+- **Currently Open To:** Junior / Trainee Java Full-Stack & Backend Software Engineer roles.
+
+---
+
+### Core Technologies
+
+| Domain | Stack |
+| :--- | :--- |
+| **Backend** | ![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=6DB33F) ![Spring Security](https://img.shields.io/badge/Spring_Security-111827?style=flat-square&logo=springsecurity&logoColor=6DB33F) ![Hibernate](https://img.shields.io/badge/Hibernate_JPA-111827?style=flat-square&logo=hibernate&logoColor=BCAE79) ![Maven](https://img.shields.io/badge/Maven-111827?style=flat-square&logo=apachemaven&logoColor=C71A36) |
+| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-111827?style=flat-square&logo=angular&logoColor=DD0031) ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&logo=tailwindcss&logoColor=38BDF8) |
+| **Data & Caching** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1) ![Redis](https://img.shields.io/badge/Redis-111827?style=flat-square&logo=redis&logoColor=DC382D) |
+| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED) ![AWS](https://img.shields.io/badge/AWS_EC2-111827?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Nginx](https://img.shields.io/badge/Nginx-111827?style=flat-square&logo=nginx&logoColor=009639) ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-111827?style=flat-square&logo=githubactions&logoColor=2088FF) ![Cloudflare](https://img.shields.io/badge/Cloudflare-111827?style=flat-square&logo=cloudflare&logoColor=F38020) ![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624) |
+| **AI & GenAI** | ![Gemini](https://img.shields.io/badge/Gemini_API-111827?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![OpenAI](https://img.shields.io/badge/OpenAI_API-111827?style=flat-square&logo=openai&logoColor=FFFFFF) ![AI Agents](https://img.shields.io/badge/AI_Agents-111827?style=flat-square&logo=anthropic&logoColor=A5B4FC) |
+
+---
+
+### Notable Projects
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **OrbitalDeck** | Real-time NASA telemetry BFF with Redis caching, Resilience4j circuit breakers, PostgreSQL JSONB fallbacks, Testcontainers/WireMock tests, and HTTPS Docker deployment on EC2. | `Java 25` `Spring Boot 4` `Angular 22` `PostgreSQL` `Redis` `AWS EC2` | [Live](https://devganesh.online) · [Repo](https://github.com/wex-ocean/orbitaldeck) |
+| **ReviewMetrics** | AI-powered business review aggregator integrating Google Places & Gemini API for sentiment analysis, stateless JWT auth, rate limiting, and Dockerized CI/CD. | `Java` `Spring Boot 4.1` `Spring Security` `Angular 21` `PostgreSQL` | [Repo](https://github.com/wex-ocean/ReviewMetrics) |
+| **Notevelly** | Responsive browser-based sticky-note workspace with drag-and-drop, localStorage persistence, and URL hash board sharing—zero backend required. | `Angular` `TypeScript` `Tailwind CSS` `Cloudflare Pages` | [Live](https://notevelly.pages.dev) · [Repo](https://github.com/wex-ocean/notevelly) |
+
+---
+
+### Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=wex-ocean&background=0B0F19&border=1F2937&ring=818CF8&fire=C084FC&currStreakLabel=A5B4FC&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&border_radius=12" alt="GitHub Streak" />
+</p>
