@@ -20,10 +20,10 @@
 
 ### About
 
-Java Full-Stack Engineer based in **Lalitpur, Nepal**, focused on building resilient REST APIs, clean Angular frontends, and containerized cloud deployments.
+Java Full-Stack Developer focused on building resilient REST APIs, maintainable backend architectures, responsive Angular frontends, and containerized cloud deployments.
 
-- **Core Focus:** Java 25, Spring Boot 4, Spring Security (JWT), Angular, PostgreSQL, Redis, Docker, and AWS.
-- **Commercial Background:** Delivered 15+ production web projects (90+ PageSpeed) and mentored 3 interns before pivoting full-time into Java backend & full-stack engineering.
+- **Core Stack:** Java 25, Spring Boot 4, Spring Security (JWT), Angular, PostgreSQL, Redis, Docker, and AWS.
+- **Engineering Focus:** Clean API design, authentication and security, database modeling, caching, automated testing, and reliable deployment pipelines.
 - **Currently Open To:** Junior / Trainee Java Full-Stack & Backend Software Engineer roles.
 
 ---
