@@ -8,7 +8,7 @@
   <a href="https://devganesh.com">
     <img src="https://img.shields.io/badge/Portfolio-devganesh.com-111827?style=for-the-badge&logo=googlechrome&logoColor=818CF8" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="https://www.linkedin.com/in/cx-ocean/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
   <a href="mailto:contact@devganesh.com">
